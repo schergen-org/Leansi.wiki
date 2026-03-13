@@ -45,4 +45,4 @@ These pages focus on the public API that helps users improve terminal output. In
 
 - Use the user pages when writing application code.
 - Use the internal pages when you need to understand behavior such as wrapping, color fallback, or widget assembly.
-- Use [Example.lean](../../Example.lean) as inspiration, but not as the complete API reference. The wiki covers functionality that the example does not use directly.
+- Use [Example.lean](https://github.com/schergen-org/Leansi/blob/main/Example.lean) as inspiration, but not as the complete API reference. The wiki covers functionality that the example does not use directly.
