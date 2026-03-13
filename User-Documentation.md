@@ -12,7 +12,7 @@
 
 Start with the basic document model, then move to styling, layout, and widgets:
 
-1. [How to use these docs](how-to-use-the-docs.md)
+1. [How to use these docs](How-to-use-these-Docs)
 2. [Doc](functions/doc.md)
 3. [Doc styling](functions/doc-styling.md)
 4. [Style](functions/style.md)
