@@ -10,7 +10,7 @@ This `/doc` directory is organized as source material for a future GitHub Wiki. 
 ## Recommended Reading Order
 
 1. [User overview](User-Documentation)
-2. [How to use these docs](user/how-to-use-the-docs.md)
+2. [How to use these docs](How-to-use-these-Docs)
 3. [Doc](user/functions/doc.md)
 4. [Doc styling](user/functions/doc-styling.md)
 5. [Alignment](user/functions/alignment.md)
