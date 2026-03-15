@@ -13,19 +13,19 @@
 Start with the basic document model, then move to styling, layout, and widgets:
 
 1. [How to use these docs](How-to-use-these-Docs)
-2. [Doc](functions/doc.md)
-3. [Doc styling](functions/doc-styling.md)
-4. [Style](functions/style.md)
-5. [Alignment](functions/alignment.md)
-6. [Layout primitives](functions/layout-primitives.md)
-7. [Layout.columns](functions/layout-columns.md)
+2. [Doc](Doc)
+3. [Doc styling](Doc Styling)
+4. [Style](Style)
+5. [Alignment](Alignment)
+6. [Layout primitives](Layout-Primitives)
+7. [Layout.columns](Layout.columns)
 8. [Layout.fitToTerminal](functions/layout-fit-to-terminal.md)
 9. [Terminal color support](functions/color-support.md)
 10. [Terminal dimensions](functions/terminal-dimensions.md)
 11. [Rendering](functions/rendering.md)
-12. [Box](functions/box.md)
-13. [Tree](functions/tree.md)
-14. [Progress bars](functions/progressbar.md)
+12. [Box](Box)
+13. [Tree](Tree)
+14. [Progress bars](Progress-Bars)
 
 ## Public API Covered Here
 
