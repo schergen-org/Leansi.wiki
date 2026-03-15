@@ -11,7 +11,7 @@ This `/doc` directory is organized as source material for a future GitHub Wiki. 
 
 1. [User overview](User-Documentation)
 2. [How to use these docs](How-to-use-these-Docs)
-3. [Doc](doc)
+3. [Doc](Doc)
 4. [Doc styling](Doc styling)
 5. [Alignment](Alignment)
 6. [Layout primitives](Layout Primitives)
