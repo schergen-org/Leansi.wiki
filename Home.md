@@ -12,14 +12,14 @@ This `/doc` directory is organized as source material for a future GitHub Wiki. 
 1. [User overview](User-Documentation)
 2. [How to use these docs](How-to-use-these-Docs)
 3. [Doc](doc)
-4. [Doc styling](user/functions/doc-styling.md)
-5. [Alignment](user/functions/alignment.md)
-6. [Layout primitives](user/functions/layout-primitives.md)
-7. [Layout.columns](user/functions/layout-columns.md)
-8. [Box](user/functions/box.md)
-9. [Tree](user/functions/tree.md)
-10. [Progress bars](user/functions/progressbar.md)
-11. [Rendering](user/functions/rendering.md)
+4. [Doc styling](Doc styling)
+5. [Alignment](Alignment)
+6. [Layout primitives](Layout Primitives)
+7. [Layout.columns](Layout.columns)
+8. [Box](Box)
+9. [Tree](Tree)
+10. [Progress bars](Progress Bars)
+11. [Rendering](Rendering)
 
 ## Coverage
 
