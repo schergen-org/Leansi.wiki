@@ -5,7 +5,7 @@ Leansi is a Lean 4 library for building terminal output from structured document
 This `/doc` directory is organized as source material for a future GitHub Wiki. It is split into two parts:
 
 - [User documentation](User-Documentation): how to use the library to improve terminal output in CLI programs.
-- [Implementation-oriented documentation](Implementation-Oriented-Documentation): how the library is structured internally, including helpers and rendering details.
+- [Implementation-oriented documentation](Implementation Oriented Documentation): how the library is structured internally, including helpers and rendering details.
 
 ## Recommended Reading Order
 
