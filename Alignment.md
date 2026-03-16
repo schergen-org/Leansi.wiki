@@ -61,6 +61,6 @@ def demo : Doc Style :=
 
 ## Related Pages
 
-- [Layout primitives](Layout primitives)
+- [Layout primitives](Layout-primitives)
 - [Layout.columns](Layout.columns)
 - [Layout.fitToTerminal](layout-fit-to-terminal)
