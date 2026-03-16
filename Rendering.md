@@ -92,6 +92,6 @@ def custom : String :=
 
 ## Related Pages
 
-- [Doc](doc.md)
-- [Style](style.md)
-- [Terminal color support](color-support.md)
+- [Doc](Doc)
+- [Style](Style)
+- [Terminal color support](color-support)
