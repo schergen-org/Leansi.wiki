@@ -97,5 +97,5 @@ def small : Doc Style :=
 
 ## Related Pages
 
-- [Style](style.md)
-- [Rendering](rendering.md)
+- [Style](Style)
+- [Rendering](Rendering)
