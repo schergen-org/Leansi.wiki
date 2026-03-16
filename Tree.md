@@ -106,5 +106,5 @@ def multiple : Doc Style :=
 
 ## Related Pages
 
-- [Layout primitives](Layout primitives)
+- [Layout primitives](Layout-primitives)
 - [Style](style)
