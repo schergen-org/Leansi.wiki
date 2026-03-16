@@ -12,10 +12,10 @@ This section explains how Leansi works internally. It is intended for readers wh
 
 ## Reading Order
 
-1. [Public API boundaries](public-api-boundaries.md)
-2. [Document and layout internals](document-and-layout-internals.md)
-3. [Color and rendering pipeline](color-and-rendering-pipeline.md)
-4. [Widget implementation notes](widget-implementation-notes.md)
+1. [Public API boundaries](public-api-boundaries)
+2. [Document and layout internals](document-and-layout-internals)
+3. [Color and rendering pipeline](color-and-rendering-pipeline)
+4. [Widget implementation notes](widget-implementation-notes)
 
 ## Relationship To The User Docs
 
