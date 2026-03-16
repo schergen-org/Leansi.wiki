@@ -23,4 +23,4 @@ The user section documents the parts of the library that should normally be used
 
 User-facing entry point:
 
-- [User overview](../user/index.md)
+- [User overview](home)
