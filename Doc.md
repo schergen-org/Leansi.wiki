@@ -65,6 +65,6 @@ def custom : Doc Nat :=
 
 ## Related Pages
 
-- [Doc styling](Doc styling)
+- [Doc styling](Doc-styling)
 - [Style](style)
-- [Rendering](rendering)
+- [Rendering](Rendering)
