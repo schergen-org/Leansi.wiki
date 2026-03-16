@@ -63,4 +63,4 @@ def demo : Doc Style :=
 
 - [Layout primitives](Layout primitives)
 - [Layout.columns](Layout.columns)
-- [Layout.fitToTerminal](layout fit to terminal)
+- [Layout.fitToTerminal](layout-fit-to-terminal)
