@@ -61,7 +61,7 @@ def block : Doc Style :=
 
 ## Related Pages
 
-- [Alignment](alignment.md)
-- [Layout.columns](layout-columns.md)
-- [Box](box.md)
-- [Tree](tree.md)
+- [Alignment](Alignment)
+- [Layout.columns](Layout.columns)
+- [Box](Box)
+- [Tree](Tree)
