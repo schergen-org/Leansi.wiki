@@ -100,7 +100,7 @@ def demo : Doc Style :=
 
 ## Related Pages
 
-- [Doc](doc.md)
-- [Style](style.md)
-- [Rendering](rendering.md)
-- [Terminal color support](color-support.md)
+- [Doc](Doc)
+- [Style](Style)
+- [Rendering](Rendering)
+- [Terminal color support](color-support)
