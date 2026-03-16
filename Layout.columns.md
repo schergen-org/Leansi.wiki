@@ -98,6 +98,6 @@ def clipped : Doc Style :=
 
 ## Related Pages
 
-- [Layout primitives](layout-primitives.md)
-- [Alignment](alignment.md)
-- [Box](box.md)
+- [Layout primitives](Layout-primitives)
+- [Alignment](Alignment)
+- [Box](Box)
