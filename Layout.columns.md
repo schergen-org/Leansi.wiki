@@ -1,5 +1,3 @@
-# Layout - Columns
-
 ## Purpose
 
 `Layout.columns` creates fixed-width, table-like terminal layouts. It is one of the central layout tools in Leansi and is heavily used in the example program.
