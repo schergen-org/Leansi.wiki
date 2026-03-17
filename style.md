@@ -44,6 +44,7 @@ Style.blink Style.reverse Style.hidden Style.strikethrough : Style → Style
 Style.fg_ansi_16 Style.bg_ansi_16 : Nat → Style → Style
 Style.fg_ansi_256 Style.bg_ansi_256 : Nat → Style → Style
 Style.fg_rgb Style.bg_rgb : Nat → Nat → Nat → Style → Style
+Style.fg_hex Style.bg_hex : String → Style → Style
 
 Style.combine : Style → Style → Style
 ```
