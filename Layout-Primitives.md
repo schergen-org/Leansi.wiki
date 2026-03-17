@@ -1,5 +1,3 @@
-# Layout Primitives
-
 ## Purpose
 
 The `Layout` namespace contains the basic combinators for arranging documents horizontally and vertically before rendering.
