@@ -1,5 +1,3 @@
-# Layout - Fit to Terminal
-
 ## Purpose
 
 `Layout.fitToTerminal` aligns a document to the current terminal width when that width can be detected.
