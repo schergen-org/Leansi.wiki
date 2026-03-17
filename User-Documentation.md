@@ -1,5 +1,3 @@
-# User Documentation
-
 ## What Leansi Gives You
 
 - structured documents instead of manual string concatenation
