@@ -14,7 +14,7 @@ Start with the basic document model, then move to styling, layout, and widgets:
 
 1. [How to use these docs](How-to-use-these-Docs)
 2. [Doc](Doc)
-3. [Doc styling](Doc Styling)
+3. [Doc styling](Doc-Styling)
 4. [Style](Style)
 5. [Alignment](Alignment)
 6. [Layout primitives](Layout-Primitives)
