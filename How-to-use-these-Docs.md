@@ -1,5 +1,3 @@
-# How To Use These Docs
-
 ## Purpose
 
 This page explains how the wiki is organized and where to start depending on what you want from Leansi.
