@@ -1,5 +1,3 @@
-# Color And Rendering Pipeline
-
 ## Purpose
 
 This page describes how Leansi turns annotated documents into ANSI-colored terminal output.
