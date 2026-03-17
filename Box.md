@@ -122,5 +122,5 @@ def rounded : Doc Style :=
 ## Related Pages
 
 - [Layout primitives](layout-primitives)
-- [Layout.columns](layout-columns)
+- [Layout.columns](layout.columns)
 - [Alignment](alignment)
