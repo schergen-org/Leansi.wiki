@@ -1,5 +1,3 @@
-# Doc
-
 ## Purpose
 
 `Doc` is the core data type of Leansi. It represents terminal output as a structured document tree, which lets the library apply layout and styling before converting the result into plain text.
