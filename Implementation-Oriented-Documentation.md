@@ -1,5 +1,3 @@
-# Implementation-Oriented Documentation
-
 This section explains how Leansi works internally. It is intended for readers who want to understand the implementation choices behind the public API, especially for the university submission.
 
 ## What This Section Covers
