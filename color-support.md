@@ -56,5 +56,5 @@ def main : IO Unit := do
 
 ## Related Pages
 
-- [Rendering](rendering.md)
-- [Style](style.md)
+- [Rendering](Rendering)
+- [Style](style)
