@@ -1,5 +1,3 @@
-# Terminal Color Support
-
 ## Purpose
 
 Leansi can detect how much color the current terminal supports and automatically downgrade richer colors when necessary.
