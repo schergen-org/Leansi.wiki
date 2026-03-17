@@ -1,4 +1,4 @@
-# Layout.fitToTerminal
+# Layout - Fit to Terminal
 
 ## Purpose
 
