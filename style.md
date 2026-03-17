@@ -103,6 +103,6 @@ def combined : Style := Style.combine base accent
 
 ## Related Pages
 
-- [Doc styling](doc-styling.md)
-- [Rendering](rendering.md)
-- [Terminal color support](color-support.md)
+- [Doc styling](doc-styling)
+- [Rendering](rendering)
+- [Terminal color support](color-support)
