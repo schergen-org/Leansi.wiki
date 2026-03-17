@@ -1,5 +1,3 @@
-# Public API Boundaries
-
 ## Purpose
 
 This page separates Leansi’s public, user-facing API from declarations that are public in Lean but mainly exist to support implementation.
