@@ -1,5 +1,3 @@
-# box
-
 ## Purpose
 
 `box` draws a border around a document and can add an optional title, padding, custom border characters, and border styling.
