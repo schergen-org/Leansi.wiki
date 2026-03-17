@@ -1,5 +1,3 @@
-# Rendering
-
 ## Purpose
 
 Rendering turns a `Doc` into text, either as a `String` or as direct terminal output. This is where Leansi interprets styles and adapts colors to terminal capabilities.
