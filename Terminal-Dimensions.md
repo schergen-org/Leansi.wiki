@@ -1,5 +1,3 @@
-# Terminal Dimensions
-
 ## Purpose
 
 `getTerminalDimensions` provides best-effort access to the current terminal size. It is useful when your output should adapt to the available width.
