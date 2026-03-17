@@ -1,5 +1,3 @@
-# tree
-
 ## Purpose
 
 Leansi can render hierarchical terminal output with branch connectors such as `├─` and `└─`.
