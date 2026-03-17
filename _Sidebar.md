@@ -4,7 +4,14 @@
 * [Doc Styling](Doc-Styling)
 * [Style](Style)
 * [Alignment](Alignment)
-* [Layout-Primitives](Layout-Primitives)
-* [text](url)
-* [text](url)
-* [text](url)
+* Layouting
+  * [Layout Primitives](Layout-Primitives)
+  * [Columns](Layout.columns)
+  * [Fit to Terminal](layout-fit-to-terminal)
+* [Color Support](color-support)
+* [Terminal Dimensions](Terminal-Dimensions) !!!
+* [Rendering](Rendering)
+* Widgets
+  * [Box](Box)
+  * [Tree](Tree)
+  * [Progress-Bars](Progress-Bars)
