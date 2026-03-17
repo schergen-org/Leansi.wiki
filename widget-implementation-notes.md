@@ -1,5 +1,3 @@
-# Widget Implementation Notes
-
 ## Purpose
 
 This page summarizes how the built-in widgets are assembled internally.
