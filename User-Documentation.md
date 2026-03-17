@@ -12,20 +12,22 @@
 
 Start with the basic document model, then move to styling, layout, and widgets:
 
-1. [How to use these docs](How-to-use-these-Docs)
-2. [Doc](Doc)
-3. [Doc styling](Doc-Styling)
+1.  [How to use these Docs](How-to-use-these-Docs)
+2.  [Doc](Doc)
+3. [Doc Styling](Doc-Styling)
 4. [Style](Style)
 5. [Alignment](Alignment)
-6. [Layout primitives](Layout-Primitives)
-7. [Layout.columns](Layout.columns)
-8. [Layout.fitToTerminal](functions/layout-fit-to-terminal.md)
-9. [Terminal color support](functions/color-support.md)
-10. [Terminal dimensions](functions/terminal-dimensions.md)
-11. [Rendering](functions/rendering.md)
-12. [Box](Box)
-13. [Tree](Tree)
-14. [Progress bars](Progress-Bars)
+6. Layouting
+  * [Layout Primitives](Layout-Primitives)
+  * [Columns](Layout.columns)
+  * [Fit to Terminal](layout-fit-to-terminal)
+7. [Color Support](color-support)
+8. [Terminal Dimensions](Terminal-Dimensions) !!!
+9. [Rendering](Rendering)
+10. Widgets
+  * [Box](Box)
+  * [Tree](Tree)
+  * [Progress-Bars](Progress-Bars)
 
 ## Public API Covered Here
 
