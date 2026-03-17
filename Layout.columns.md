@@ -1,4 +1,4 @@
-# Layout.columns
+# Layout - Columns
 
 ## Purpose
 
