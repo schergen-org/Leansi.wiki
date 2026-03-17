@@ -42,5 +42,5 @@ def main : IO Unit := do
 
 ## Related Pages
 
-- [Terminal dimensions](terminal-dimensions.md)
-- [Alignment](alignment.md)
+- [Terminal dimensions](terminal-dimensions)
+- [Alignment](alignment)
