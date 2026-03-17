@@ -44,6 +44,8 @@ fg_ansi_256 : Nat → Doc Style → Style → Doc Style
 bg_ansi_256 : Nat → Doc Style → Style → Doc Style
 fg_rgb : Nat → Nat → Nat → Doc Style → Style → Doc Style
 bg_rgb : Nat → Nat → Nat → Doc Style → Style → Doc Style
+fg_hex : String → Doc Style → Style → Doc Style
+bg_hex : String → Doc Style → Style → Doc Style
 ```
 
 ## Behavior
@@ -62,9 +64,9 @@ The color helpers only request colors. The actual terminal output still depends 
 
 ## Parameters and Configuration
 
-For `fg_ansi_256`, `bg_ansi_256`, `fg_rgb`, and `bg_rgb`:
+For `fg_ansi_256`, `bg_ansi_256`, `fg_rgb`, `bg_rgb`, `fg_hex` and `bg_hex`:
 
-- color or RGB components specify the requested color
+- color, RGB or hex components specify the requested color
 - the `Doc Style` argument is the document to style
 - the optional trailing `Style` parameter lets you merge the new color into an existing base style
 
@@ -86,6 +88,7 @@ def demo : Doc Style :=
   (Doc.text "bold" |> bold) ++ Doc.text ", " ++
   (Doc.text "underline" |> underline) ++ Doc.text ", " ++
   (Doc.text "rgb" |> fg_rgb 100 150 220) ++ Doc.text ", " ++
+  (Doc.text "hex" |> fg_hex "#00ffcc") ++ Doc.text ", " ++
   (Doc.text "background" |> bg_bright_blue)
 ```
 
@@ -93,6 +96,7 @@ def demo : Doc Style :=
 
 - `grey` and `gray` are aliases of `bright_black`.
 - `bg_grey` and `bg_gray` are aliases of `bg_bright_black`.
+- Hex codes are internaly translated to RGB
 - These helpers are the most convenient API for normal CLI code.
 - If you need to construct styles manually or combine styles explicitly, see [Style](style.md).
 
