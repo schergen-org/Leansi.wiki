@@ -1,5 +1,3 @@
-# Document And Layout Internals
-
 ## Purpose
 
 This page explains the lower-level document and layout helpers that power alignment, wrapping, boxes, trees, and columns.
