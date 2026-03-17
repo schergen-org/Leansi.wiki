@@ -1,5 +1,3 @@
-# Progress Bars
-
 ## Purpose
 
 Leansi includes a ready-made progress bar widget for terminal status displays.
