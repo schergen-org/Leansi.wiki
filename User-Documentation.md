@@ -18,16 +18,16 @@ Start with the basic document model, then move to styling, layout, and widgets:
 4. [Style](Style)
 5. [Alignment](Alignment)
 6. Layouting
-  * [Layout Primitives](Layout-Primitives)
-  * [Columns](Layout.columns)
-  * [Fit to Terminal](layout-fit-to-terminal)
+   * [Layout Primitives](Layout-Primitives)
+   * [Columns](Layout.columns)
+   * [Fit to Terminal](layout-fit-to-terminal)
 7. [Color Support](color-support)
 8. [Terminal Dimensions](Terminal-Dimensions) !!!
 9. [Rendering](Rendering)
 10. Widgets
-  * [Box](Box)
-  * [Tree](Tree)
-  * [Progress-Bars](Progress-Bars)
+   * [Box](Box)
+   * [Tree](Tree)
+   * [Progress-Bars](Progress-Bars)
 
 ## Public API Covered Here
 
