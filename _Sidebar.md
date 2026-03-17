@@ -9,7 +9,7 @@
   * [Columns](Layout.columns)
   * [Fit to Terminal](layout-fit-to-terminal)
 * [Color Support](color-support)
-* [Terminal Dimensions](Terminal-Dimensions) !!!
+* [Terminal Dimensions](Terminal-Dimensions)
 * [Rendering](Rendering)
 * Widgets
   * [Box](Box)
