@@ -1,5 +1,3 @@
-# Style
-
 ## Purpose
 
 `Style` is the low-level styling type used inside `Doc Style`. This page is for users who want more control than the convenience helpers in `leansi.Doc`.
