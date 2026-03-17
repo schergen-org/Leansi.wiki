@@ -1,5 +1,3 @@
-# Doc Styling
-
 ## Purpose
 
 The `leansi.Doc` namespace provides the main end-user styling API. These functions attach `Style` annotations to `Doc Style` values without forcing you to build `Style` structures manually.
