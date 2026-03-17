@@ -1,5 +1,3 @@
-# Alignment
-
 ## Purpose
 
 Leansi can align documents to a fixed width. This is useful for banners, labels, columns, and wrapped output in terminal interfaces.
