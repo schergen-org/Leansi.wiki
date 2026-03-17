@@ -25,9 +25,9 @@ Start with the basic document model, then move to styling, layout, and widgets:
 8. [Terminal Dimensions](Terminal-Dimensions) !!!
 9. [Rendering](Rendering)
 10. Widgets
-   * [Box](Box)
-   * [Tree](Tree)
-   * [Progress-Bars](Progress-Bars)
+    * [Box](Box)
+    * [Tree](Tree)
+    * [Progress-Bars](Progress-Bars)
 
 ## Public API Covered Here
 
